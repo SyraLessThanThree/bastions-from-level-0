@@ -12,6 +12,7 @@
   "authors": [
     {
       "name": "SyraLessThanThree",
+      "discord": "syralessthanthree",
       "flags": {}
     }
   ],
@@ -29,5 +30,6 @@
       }
     ]
   },
-  "description": "<p>A really simple module that just enables DnD5e Bastions from Level 0 instead of Level 5.</p><p>Its just one line lol.</p>"
+  "description": "<p>A really simple module that just enables DnD5e Bastions from Level 0 instead of Level 5.</p><p>Its just one line lol.</p>",
+  "url": "https://github.com/SyraLessThanThree/bastions-from-level-0/tree/main"
 }

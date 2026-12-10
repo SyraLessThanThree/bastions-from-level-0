@@ -1,0 +1,33 @@
+{
+  "id": "bastions-from-level-0",
+  "scripts": [
+    "scripts/main.js"
+  ],
+  "title": "Bastions from Level 0",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "SyraLessThanThree",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "4.1.0"
+        }
+      }
+    ]
+  },
+  "description": "<p>A really simple module that just enables DnD5e Bastions from Level 0 instead of Level 5.</p><p>Its just one line lol.</p>"
+}

@@ -22,7 +22,6 @@
         "id": "dnd5e",
         "type": "system",
         "compatibility": {
-          "minimum": "4.1.0"
         }
       }
     ]

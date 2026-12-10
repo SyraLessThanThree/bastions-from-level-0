@@ -32,6 +32,6 @@
   },
   "description": "<p>A really simple module that just enables DnD5e Bastions from Level 0 instead of Level 5.</p><p>Its just one line lol.</p>",
   "url": "https://github.com/SyraLessThanThree/bastions-from-level-0/",
-  "manifest": "https://github.com/SyraLessThanThree/bastions-from-level-0/releases/download/1.0.0/bastions-from-level-0-release-1.0.0.zip",
-  "download": "https://github.com/foundryvtt/dnd5e/releases/download/release-1.0.0/bastions-from-level-0-release-1.0.0.zip"
+  "manifest": "https://raw.githubusercontent.com/SyraLessThanThree/bastions-from-level-0/refs/heads/main/module.json",
+  "download": "https://github.com/SyraLessThanThree/bastions-from-level-0/releases/download/1.0.0/bastions-from-level-0-release-1.0.0.zip"
 }
